@@ -1,0 +1,54 @@
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+}
+
+section{
+    padding:90px 0;
+}
+
+.home{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.home img{
+    width:320px;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.navbar-nav .nav-link{
+    margin-left:15px;
+}
+
+@media(max-width:768px){
+
+.home{
+text-align:center;
+}
+
+.home img{
+margin-top:30px;
+width:220px;
+}
+
+}
